@@ -23,7 +23,7 @@
     {
       "repo": "heygen-com/hyperframes",
       "pr": 5182,
-      "claimed": "11 required status checks on a protected main",
+      "claimed": "11 required status checks on a protected main (12 as of 2026-12-03)",
       "actual": "one of them, 'Studio: edit accuracy gate', had no needs.changes.result guard; a failed changes job leaves its outputs unset, the job skips, and GitHub reports a skipped job as Success",
       "proven": "read the branch's required set from the public rulesets API and resolved each finding against it; 6 sibling required checks already carry the guard",
       "delivered": "one line, in their own idiom. 16 other findings deliberately not sent: not required checks, so no merge gate passes through them"
